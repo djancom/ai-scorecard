@@ -1,0 +1,205 @@
+{
+  "as_of": "2026-Q4",
+  "as_of_label": "Q4 2026",
+  "source": "TSY screen (TickerSymbolYOU), Q4 2026",
+  "pe_threshold": 19.8,
+  "pe_threshold_note": "19.8 is the S&P 500's 5-year average.",
+  "growth_note": "Own growth: free cash flow and more cash and investments than debt.",
+  "pe_note": "Forward P/E: on the next 12 months' expected earnings; 19.8 is the S&P 500's 5-year average.",
+  "note": "Test marks, labels and scores are hand-entered from the TSY AI stocks scorecard and are not fetched live. Only Off 52-week high is live. Displayed scores are TSY's. All 12 rows' tick counts match those scores (pass = 1, too-close / fail / blank = 0).",
+  "rows": [
+    {
+      "id": "TSM",
+      "company": "TSMC",
+      "ticker": "TSM",
+      "yahoo": "TSM",
+      "off_high_tsy": -22,
+      "highlight": false,
+      "score": 4,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$92B net cash" },
+        "pe": { "mark": "pass", "text": "18.1x" },
+        "china": { "mark": "pass", "text": "5%" },
+        "challengers": { "mark": "pass", "text": "Makes both" },
+        "backlog": { "mark": "fail", "text": "Not disclosed" }
+      }
+    },
+    {
+      "id": "SKHY",
+      "company": "SK hynix",
+      "ticker": "SKHY",
+      "yahoo": "SKHY",
+      "yahoo_fallback": "000660.KS",
+      "off_high_tsy": -33,
+      "highlight": false,
+      "score": 3,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$71B net cash" },
+        "pe": { "mark": "pass", "text": "3.5x" },
+        "china": { "mark": "fail", "text": "22.6%" },
+        "challengers": { "mark": "pass", "text": "TPU and Maia" },
+        "backlog": { "mark": "close", "text": "50%+ of 2027–28" }
+      }
+    },
+    {
+      "id": "MU",
+      "company": "Micron",
+      "ticker": "MU",
+      "yahoo": "MU",
+      "off_high_tsy": -42,
+      "highlight": false,
+      "score": 4,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$68B net cash" },
+        "pe": { "mark": "pass", "text": "4.2x" },
+        "china": { "mark": "pass", "text": "11%" },
+        "challengers": { "mark": "pass", "text": "AMD and Trainium" },
+        "backlog": { "mark": "close", "text": "1.0 yr" }
+      }
+    },
+    {
+      "id": "NVDA",
+      "company": "NVIDIA",
+      "ticker": "NVDA",
+      "yahoo": "NVDA",
+      "off_high_tsy": -36,
+      "highlight": true,
+      "score": 3,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$60B net cash" },
+        "pe": { "mark": "pass", "text": "10.8x" },
+        "china": { "mark": "pass", "text": "9.5%" },
+        "challengers": { "mark": "fail", "text": "Incumbent" },
+        "backlog": { "mark": "fail", "text": "<0.1 yr" }
+      }
+    },
+    {
+      "id": "GEV",
+      "company": "GE Vernova",
+      "ticker": "GEV",
+      "yahoo": "GEV",
+      "off_high_tsy": -33,
+      "highlight": false,
+      "score": 4,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$12.6B net cash" },
+        "pe": { "mark": "fail", "text": "34.0x" },
+        "china": { "mark": "pass", "text": "Asia 12%" },
+        "challengers": { "mark": "pass", "text": "Any chip wins" },
+        "backlog": { "mark": "pass", "text": "4.5 yrs" }
+      }
+    },
+    {
+      "id": "ASML",
+      "company": "ASML",
+      "ticker": "ASML",
+      "yahoo": "ASML",
+      "off_high_tsy": -33,
+      "highlight": false,
+      "score": 2,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$12.3B net cash" },
+        "pe": { "mark": "fail", "text": "21.4x" },
+        "china": { "mark": "fail", "text": "23%" },
+        "challengers": { "mark": "pass", "text": "Sells to all" },
+        "backlog": { "mark": "close", "text": "~1 yr (2025)" }
+      }
+    },
+    {
+      "id": "AMD",
+      "company": "AMD",
+      "ticker": "AMD",
+      "yahoo": "AMD",
+      "off_high_tsy": -30,
+      "highlight": false,
+      "score": 1,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$6.6B net cash" },
+        "pe": { "mark": "fail", "text": "30.8x" },
+        "china": { "mark": "fail", "text": "22.4%" },
+        "challengers": { "mark": "fail", "text": "Rival" },
+        "backlog": { "mark": "fail", "text": "<0.1 yr" }
+      }
+    },
+    {
+      "id": "LRCX",
+      "company": "Lam Research",
+      "ticker": "LRCX",
+      "yahoo": "LRCX",
+      "off_high_tsy": -53,
+      "highlight": false,
+      "score": 2,
+      "tests": {
+        "growth": { "mark": "pass", "text": "$3.7B net cash" },
+        "pe": { "mark": "close", "text": "20.0x" },
+        "china": { "mark": "fail", "text": "35%" },
+        "challengers": { "mark": "pass", "text": "Sells to all" },
+        "backlog": { "mark": "fail", "text": "0.1 yr" }
+      }
+    },
+    {
+      "id": "VRT",
+      "company": "Vertiv",
+      "ticker": "VRT",
+      "yahoo": "VRT",
+      "off_high_tsy": -47,
+      "highlight": false,
+      "score": 1,
+      "tests": {
+        "growth": { "mark": "close", "text": "$0.35B net cash" },
+        "pe": { "mark": "fail", "text": "21.7x" },
+        "china": { "mark": "close", "text": "Asia 18%" },
+        "challengers": { "mark": "pass", "text": "Any chip wins" },
+        "backlog": { "mark": "close", "text": "1.1 yrs (2025)" }
+      }
+    },
+    {
+      "id": "KLAC",
+      "company": "KLA",
+      "ticker": "KLAC",
+      "yahoo": "KLAC",
+      "off_high_tsy": -50,
+      "highlight": false,
+      "score": 1,
+      "tests": {
+        "growth": { "mark": "fail", "text": "$1.3B net debt" },
+        "pe": { "mark": "fail", "text": "24.1x" },
+        "china": { "mark": "fail", "text": "34.5%" },
+        "challengers": { "mark": "pass", "text": "Sells to all" },
+        "backlog": { "mark": "close", "text": "0.9 yr" }
+      }
+    },
+    {
+      "id": "AVGO",
+      "company": "Broadcom",
+      "ticker": "AVGO",
+      "yahoo": "AVGO",
+      "off_high_tsy": -31,
+      "highlight": false,
+      "score": 2,
+      "tests": {
+        "growth": { "mark": "fail", "text": "$35B net debt" },
+        "pe": { "mark": "close", "text": "19.9x" },
+        "china": { "mark": "pass", "text": "17%" },
+        "challengers": { "mark": "fail", "text": "Rival" },
+        "backlog": { "mark": "pass", "text": "2.0 yrs" }
+      }
+    },
+    {
+      "id": "CRWV",
+      "company": "CoreWeave",
+      "ticker": "CRWV",
+      "yahoo": "CRWV",
+      "off_high_tsy": -63,
+      "highlight": false,
+      "score": 1,
+      "tests": {
+        "growth": { "mark": "fail", "text": "Burns cash" },
+        "pe": { "mark": "fail", "text": "No profit" },
+        "china": { "mark": "na", "text": "—" },
+        "challengers": { "mark": "na", "text": "—" },
+        "backlog": { "mark": "pass", "text": "13 yrs" }
+      }
+    }
+  ]
+}
